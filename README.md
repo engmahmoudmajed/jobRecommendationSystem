@@ -1,7 +1,3 @@
- I can't directly create downloadable files, but I can provide you with the complete markdown content that you can easily save yourself.
-
-Here's the full content for your `README.md` file:
-
 ```markdown
 # Job Recommendation System
 
